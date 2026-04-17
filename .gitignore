@@ -1,0 +1,35 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.class
+*.ctxt
+
+# JAR file
+*.jar
+
+# Default IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven
+/target/
+
+# Gradle
+/.gradle/
+build/
+
+# Eclipse
+/.metadata/
+/.classpath
+/.project
+/.settings/
+
+# Others
+.DS_Store
+Thumbs.db
